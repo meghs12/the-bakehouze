@@ -17,11 +17,23 @@ export const CATEGORY_META: CategoryMeta[] = [
     blurb:
       "NYC-style thick cookies with crackly tops and a soft, gooey middle. Baked to order, every single time.",
   },
+  // {
+  //   id: "buns",
+  //   title: "Korean Cream Cheese Buns",
+  //   blurb:
+  //     "Soft, fluffy buns filled with creamy, garlicky-herby cream cheese.",
+  // },
   {
-  id: "buns",
-  title: "Korean Cream Cheese Buns",
-  blurb:
-    "Soft, fluffy buns filled with creamy, garlicky-herby cream cheese.",
+    id: "cinnamon-rolls",
+    title: "Cinnamon Rolls",
+    blurb:
+      "Soft, pillowy rolls swirled with cinnamon and baked fresh. Best enjoyed warm.",
+  },
+  {
+    id: "mini-cupcakes",
+    title: "Mini Cupcakes",
+    blurb:
+      "Bite-sized cupcakes in a set of 15. Pick your three favourite flavours, five of each.",
   },
   {
     id: "cheesecake",
@@ -63,10 +75,10 @@ export const CATEGORY_META: CategoryMeta[] = [
 
 export const PRODUCTS: Product[] = [
   // ── COOKIES ───────────────────────────────────────────────────────────────
-   {
+  {
     slug: "slutty-cookie",
     name: "Slutty Cookie",
-    price: 120,
+    price: 128,
     image: "/Products/slutty.jpeg",
     category: "cookies",
     description:
@@ -78,19 +90,43 @@ export const PRODUCTS: Product[] = [
     isBestseller: true,
     isFeatured: true,
   },
- 
+  // {
+  //   slug: "coffee-mocha-cookie",
+  //   name: "Coffee Mocha Cookie",
+  //   price: 109,
+  //   category: "cookies",
+  //   weight: "70-80g",
+  //   isEggless: true,
+  //   isWeeklySpecial: true,
+  //   description: "Dark chocolate cookie with mocha ganache and milk choc beans.",
+  //   longDescription:
+  //     "A rich dark chocolate cookie topped with silky mocha ganache and finished with crunchy milk chocolate beans. Coffee and chocolate in perfect harmony.",
+  // },
+  {
+    slug: "hangry",
+    name: "Hangry",
+    price: 120,
+    image: "/Products/hangry.jpeg",
+    category: "cookies",
+   // weight: "70-80g",
+    isEggless: true,
+    isWeeklySpecial: true,
+    description: "Dark chocolate cookie filled with peanuts, milk chocolate and caramel.",
+    longDescription:
+      "Hangry? This one's for you. A dark chocolate cookie stuffed with roasted peanuts, milk chocolate and gooey caramel, like your favourite candy bar in cookie form.",
+  },
 
   {
     slug: "og-chocolate-chip",
     name: "The OG Chocolate Chip",
-    price: 79,
-    image: "/Products/og (1).jpeg",
+    price: 87,
+    image: "/Products/original.jpeg",
     category: "cookies",
-    weight: "70-80g",
+    //weight: "70-80g",
     isEggless: true,
     isBestseller: true,
     isFeatured: true,
-    
+
     description: "Brown-butter base, pools of milk chocolate, a whisper of sea salt.",
     longDescription:
       "The one that started it all. A brown-butter dough rested overnight for deep, toffee notes, loaded with pools of melting milk chocolate and finished with flaky sea salt. Thick, chewy edges and a soft centre.",
@@ -98,7 +134,7 @@ export const PRODUCTS: Product[] = [
   // {
   //   slug: "mint-chocolate-chip",
   //   name: "Mint Chocolate Chip",
-  //   price: 79,
+  //   price: 87,
   //   image: "/Products/mint.jpeg",
   //   category: "cookies",
   //   weight: "70-80g",
@@ -111,10 +147,10 @@ export const PRODUCTS: Product[] = [
     slug: "oreo-cookies-n-cream",
     name: "Oreo Cookies n Cream",
 
-    price: 85,
+    price: 93,
     image: "/Products/oreo cookies n cream.png",
     category: "cookies",
-    weight: "70-80g",
+    //weight: "70-80g",
     isEggless: true,
     isFeatured: true,
     description: "Crushed Oreos and white chocolate in a vanilla-rich dough.",
@@ -124,10 +160,10 @@ export const PRODUCTS: Product[] = [
   {
     slug: "red-velvet-white-chocolate-chip",
     name: "Red Velvet White Chocolate Chip",
-    price: 85,
+    price: 93,
     image: "/Products/red velvet.jpeg",
     category: "cookies",
-    weight: "70-80g",
+    //weight: "70-80g",
     isEggless: true,
     description: "Cocoa-kissed red velvet studded with white chocolate.",
     longDescription:
@@ -136,10 +172,10 @@ export const PRODUCTS: Product[] = [
   {
     slug: "double-chocolate-cookie",
     name: "Double Chocolate Cookie",
-    price: 80,
+    price: 88,
     image: "/Products/double choc.png",
     category: "cookies",
-    weight: "70-80g",
+    //weight: "70-80g",
     isEggless: true,
     description: "Dark cocoa dough with a double hit of melting chocolate.",
     longDescription:
@@ -148,10 +184,10 @@ export const PRODUCTS: Product[] = [
   {
     slug: "triple-chocolate-chip",
     name: "Triple Chocolate Chip",
-    price: 85,
+    price: 93,
     image: "/Products/triple choc.png",
     category: "cookies",
-    weight: "70-80g",
+    //weight: "70-80g",
     isEggless: true,
     isBestseller: true,
     description: "Dark, milk and white chocolate in one decadent cookie.",
@@ -161,10 +197,10 @@ export const PRODUCTS: Product[] = [
   {
     slug: "nutella-filled-milk-chocolate-chip",
     name: "Nutella Filled Milk Chocolate Chip",
-    price: 85,
+    price: 93,
     image: "/Products/nutella.jpeg",
     category: "cookies",
-    weight: "70-80g",
+    //weight: "70-80g",
     isEggless: true,
     isFeatured: true,
     description: "Molten Nutella core inside a milk-chocolate-chip cookie.",
@@ -174,10 +210,10 @@ export const PRODUCTS: Product[] = [
   {
     slug: "dark-chocolate-salted-caramel",
     name: "Dark Chocolate & Salted Caramel",
-    price: 90,
+    price: 98,
     image: "/Products/dcsc.png",
     category: "cookies",
-    weight: "70-80g",
+    //weight: "70-80g",
     isEggless: true,
     description: "Bittersweet chocolate and a gooey salted-caramel centre.",
     longDescription:
@@ -186,10 +222,10 @@ export const PRODUCTS: Product[] = [
   {
     slug: "biscoff-white-chocolate",
     name: "Biscoff & White Chocolate",
-    price: 95,
-    image: "/Products/biscoff.png",
+    price: 103,
+    image: "/Products/biscookie.jpeg",
     category: "cookies",
-    weight: "70-80g",
+    //weight: "70-80g",
     isEggless: true,
     isBestseller: true,
     description: "Caramelised Biscoff swirl with creamy white chocolate.",
@@ -199,10 +235,10 @@ export const PRODUCTS: Product[] = [
   {
     slug: "dark-chocolate-nutella",
     name: "Dark Chocolate & Nutella",
-    price: 95,
+    price: 103,
     image: "/Products/dark choc nutella.jpeg",
     category: "cookies",
-    weight: "70-80g",
+    //weight: "70-80g",
     isEggless: true,
     description: "Rich dark cocoa dough with a hazelnut Nutella ribbon.",
     longDescription:
@@ -211,10 +247,10 @@ export const PRODUCTS: Product[] = [
   {
     slug: "blueberry-white-chocolate",
     name: "Blueberry & white chocolate chip",
-    price: 95,
+    price: 103,
     image: "/Products/blueberry.png",
     category: "cookies",
-    weight: "70-80g",
+    //weight: "70-80g",
     isEggless: true,
     description: "Balance of caramelised white chocolate bits with bursts of real tangy blueberry.",
     longDescription:
@@ -223,27 +259,58 @@ export const PRODUCTS: Product[] = [
   {
     slug: "roasted-almonds-milk-chocolate",
     name: "Roasted Almonds & Milk Chocolate",
-    price: 99,
-    image: "/Products/roasted.jpeg",
+    price: 107,
+    image: "/Products/ramc (1).jpeg",
     category: "cookies",
-    weight: "70-80g",
+    //weight: "70-80g",
     isEggless: true,
     description: "Toasty roasted almonds and mellow milk chocolate.",
     longDescription:
       "Toasty roasted almonds and mellow milk chocolate in a chewy cookie with a satisfying nutty crunch in every bite.",
   },
-  // ── BUNS  ────────────────────────────────────────────
-   {
-    slug: "korean-cream-cheese-bun",
-    name: "Korean Cream Cheese Bun",
-    price: 169,
-    image: "/Products/KCB.jpeg",
-    category: "buns",
-    isWeeklySpecial: true,
-    description:
-      "Soft, fluffy bun filled with garlicky-herby cream cheese.",
+
+  // ── BUNS (removed from menu, kept commented) ──────────────────────────────
+  //  {
+  //   slug: "korean-cream-cheese-bun",
+  //   name: "Korean Cream Cheese Bun",
+  //   price: 169,
+  //   image: "/Products/KCB.jpeg",
+  //   category: "buns",
+  //   isWeeklySpecial: true,
+  //   description:
+  //     "Soft, fluffy bun filled with garlicky-herby cream cheese.",
+  //   isEggless: true,
+  //   isFeatured: true,
+  // },
+
+  // ── CINNAMON ROLLS ────────────────────────────────────────────────────────
+  {
+    slug: "cinnamon-rolls-set-of-4",
+    name: "Cinnamon Rolls (Set of 4)",
+    price: 415,
+    image: "/Products/cinnrolls.jpeg",
+    category: "cinnamon-rolls",
+    weight: "Set of 4",
     isEggless: true,
-    isFeatured: true,
+    isWeeklySpecial: true,
+    description: "A regular set of 4 soft, gooey cinnamon rolls.",
+    longDescription:
+      "Four soft, pillowy cinnamon rolls swirled with cinnamon sugar and baked fresh. Warm, gooey and made for sharing.",
+  },
+
+  // ── MINI CUPCAKES ─────────────────────────────────────────────────────────
+  {
+    slug: "mini-cupcakes-set-of-15",
+    name: "Mini Cupcakes (Set of 15)",
+    price: 399,
+    image: "/Products/minic.jpeg",
+    category: "mini-cupcakes",
+    weight: "Set of 15",
+    isEggless: true,
+    isWeeklySpecial: true,
+    description: "15 mini cupcakes: choose 3 flavours, 5 of each.",
+    longDescription:
+      "Fifteen mini cupcakes of your choice: pick any three flavours and get five of each. Choose from Nutella Chocolate, Red Velvet, Blueberry Vanilla, Biscoff Vanilla, Crème Brûlée and Coffee Mocha.",
   },
 
   // ── CHEESECAKE (MINI BASQUES) ────────────────────────────────────────────
@@ -322,10 +389,10 @@ export const PRODUCTS: Product[] = [
   },
 
   // ── BROWNIE SLABS ─────────────────────────────────────────────────────────
-    {
+  {
     slug: "assorted-brownie-250g",
     name: "Assorted Brownie Slab",
-    price: 400,
+    price: 450,
     image: "/Products/assBrownie.jpeg",
     category: "brownies",
     weight: "250g",
@@ -334,16 +401,10 @@ export const PRODUCTS: Product[] = [
     longDescription:
       "Can't pick just one? This slab brings together a selection of our favourite brownie flavours — plain, Biscoff, Nutella and more — cut thick and ready to share.",
   },
-
-
-
-
-
-  
   {
     slug: "plain-brownie-250g",
     name: "Plain Brownie Slab",
-    price: 325,
+    price: 375,
     image: "/Products/plain250.jpeg",
     category: "brownies",
     weight: "250g",
@@ -355,7 +416,7 @@ export const PRODUCTS: Product[] = [
   {
     slug: "plain-brownie-500g",
     name: "Plain Brownie Slab",
-    price: 650,
+    price: 700,
     image: "/Products/plain brownies.jpeg",
     category: "brownies",
     weight: "500g",
@@ -367,7 +428,7 @@ export const PRODUCTS: Product[] = [
   {
     slug: "triple-chocolate-brownie-250g",
     name: "Triple Chocolate Brownie Slab",
-    price: 350,
+    price: 400,
     image: "/Products/cookie dough (2).jpeg",
     category: "brownies",
     weight: "250g",
@@ -380,7 +441,7 @@ export const PRODUCTS: Product[] = [
   {
     slug: "triple-chocolate-brownie-500g",
     name: "Triple Chocolate Brownie Slab",
-    price: 700,
+    price: 750,
     image: "/Products/cookie dough (2).jpeg",
     category: "brownies",
     weight: "500g",
@@ -392,7 +453,7 @@ export const PRODUCTS: Product[] = [
   {
     slug: "biscoff-brownie-250g",
     name: "Biscoff Brownie Slab",
-    price: 375,
+    price: 425,
     image: "/Products/biscoffbrownie.jpeg",
     category: "brownies",
     weight: "250g",
@@ -406,7 +467,7 @@ export const PRODUCTS: Product[] = [
     slug: "biscoff-brownie-500g",
     name: "Biscoff Brownie Slab",
     image: "/Products/biscoffbrownie.jpeg",
-    price: 750,
+    price: 800,
     category: "brownies",
     weight: "500g",
     isEggless: true,
@@ -417,7 +478,7 @@ export const PRODUCTS: Product[] = [
   {
     slug: "nutella-brownie-250g",
     name: "Nutella Brownie Slab",
-    price: 375,
+    price: 425,
     image: "/Products/nutela250.jpeg",
     category: "brownies",
     weight: "250g",
@@ -430,7 +491,7 @@ export const PRODUCTS: Product[] = [
     slug: "nutella-brownie-500g",
     name: "Nutella Brownie Slab",
     image: "/Products/nutellabrownie.jpeg",
-    price: 750,
+    price: 800,
     category: "brownies",
     weight: "500g",
     isEggless: true,
@@ -442,7 +503,7 @@ export const PRODUCTS: Product[] = [
     slug: "cookie-dough-brownie-250g",
     name: "Cookie Dough Brownie Slab",
     image: "/Products/cookie dough (1).jpeg",
-    price: 400,
+    price: 450,
     category: "brownies",
     weight: "250g",
     isEggless: true,
@@ -455,7 +516,7 @@ export const PRODUCTS: Product[] = [
     slug: "cookie-dough-brownie-500g",
     name: "Cookie Dough Brownie Slab",
     image: "/Products/cookie dough (1).jpeg",
-    price: 800,
+    price: 850,
     category: "brownies",
     weight: "500g",
     isEggless: true,
@@ -466,7 +527,7 @@ export const PRODUCTS: Product[] = [
   {
     slug: "roasted-almonds-brownie-250g",
     name: "Roasted Almonds Brownie Slab",
-    price: 425,
+    price: 475,
     image: "/Products/roasted250.jpeg",
     category: "brownies",
     weight: "250g",
@@ -479,7 +540,7 @@ export const PRODUCTS: Product[] = [
     slug: "roasted-almonds-brownie-500g",
     name: "Roasted Almonds Brownie Slab",
     image: "/Products/roastedbrownie.jpeg",
-    price: 850,
+    price: 900,
     category: "brownies",
     weight: "500g",
     isEggless: true,
@@ -492,7 +553,7 @@ export const PRODUCTS: Product[] = [
   {
     slug: "regular-chocolate-chip-cookie-tin",
     name: "Regular Chocolate Chip Cookie Tin",
-    price: 650,
+    price: 700,
     image: "/Products/occ.png",
     category: "cookie-tins",
     weight: "420-450g",
@@ -506,7 +567,7 @@ export const PRODUCTS: Product[] = [
   {
     slug: "double-chocolate-chip-cookie-tin",
     name: "Double Chocolate Chip Cookie Tin",
-    price: 700,
+    price: 750,
     image: "/Products/dcc.jpeg",
     category: "cookie-tins",
     weight: "420-450g",
@@ -520,7 +581,7 @@ export const PRODUCTS: Product[] = [
   {
     slug: "triple-chocolate-chip-cookie-tin",
     name: "Triple Chocolate Chip Cookie Tin",
-    price: 750,
+    price: 800,
     image: "/Products/tcc.jpeg",
     category: "cookie-tins",
     weight: "420-450g",
@@ -534,7 +595,7 @@ export const PRODUCTS: Product[] = [
   {
     slug: "biscoff-white-chocolate-cookie-tin",
     name: "Biscoff White Chocolate Cookie Tin",
-    price: 800,
+    price: 850,
     image: "/Products/bcc.png",
     category: "cookie-tins",
     weight: "420-450g",
@@ -548,7 +609,7 @@ export const PRODUCTS: Product[] = [
   {
     slug: "nutella-milk-chocolate-cookie-tin",
     name: "Nutella Milk Chocolate Cookie Tin",
-    price: 800,
+    price: 850,
     image: "/Products/nmccc.jpeg",
     category: "cookie-tins",
     weight: "420-450g",
@@ -562,7 +623,7 @@ export const PRODUCTS: Product[] = [
   {
     slug: "red-velvet-white-chocolate-chip-cookie-tin",
     name: "Red Velvet White Chocolate Chip Cookie Tin",
-    price: 800,
+    price: 850,
     image: "/Products/rcc.png",
     category: "cookie-tins",
     weight: "420-450g",
@@ -578,10 +639,10 @@ export const PRODUCTS: Product[] = [
   {
     slug: "bbcc-banana-bread-half-pound",
     name: "Brown Butter Chocolate Chip Banana Bread",
-    price: 230,
+    price: 280,
     image: "/Products/bbccbb.jpeg",
     category: "banana-bread",
-    weight: "1/2 lb",
+    weight: "225g",
     isEggless: true,
     description: "Nutty brown butter, ripe banana and pools of chocolate chip.",
     longDescription:
@@ -590,10 +651,10 @@ export const PRODUCTS: Product[] = [
   {
     slug: "bbcc-banana-bread-one-pound",
     name: "Brown Butter Chocolate Chip Banana Bread",
-    price: 459,
+    price: 509,
     image: "/Products/bbccbb.jpeg",
     category: "banana-bread",
-    weight: "1 lb",
+    weight: "450g",
     isEggless: true,
     description: "Nutty brown butter, ripe banana and pools of chocolate chip.",
     longDescription:
@@ -602,10 +663,10 @@ export const PRODUCTS: Product[] = [
   {
     slug: "bbcc-banana-bread-two-pound",
     name: "Brown Butter Chocolate Chip Banana Bread",
-    price: 899,
+    price: 949,
     image: "/Products/bbccbb.jpeg",
     category: "banana-bread",
-    weight: "2 lb",
+    weight: "500g",
     isEggless: true,
     description: "Nutty brown butter, ripe banana and pools of chocolate chip.",
     longDescription:
@@ -651,17 +712,17 @@ export const PRODUCTS: Product[] = [
     longDescription:
       "Seven freshly baked cookies at 30g each, boxed for gifting. A neat, giftable format perfect for sharing or self-indulgence.",
   },
-  {
-    slug: "cookie-gifting-set-of-7-assorted",
-    name: "Cookie Gift Set — 7 Assorted Cookies",
-    price: 480,
-    image: "/Products/combo2.jpeg",
+   {
+    slug: "cookie-gifting-set-of-9-assorted",
+    name: "Cookie Gift Set — 9 Assorted Cookies",
+    price: 799,
+    image: "/Products/9assorted.jpeg",
     category: "gifting",
-    weight: "7 assorted",
+    weight: "9 assorted",
     isEggless: true,
-    description: "A set of 7 assorted cookies — one box, every flavour.",
+    description: "A pack of 9 assorted cookies — one box, plenty to share.",
     longDescription:
-      "Seven cookies, seven different flavours in one gift box — a curated assortment so there's something for everyone.",
+      "Nine freshly baked cookies in an assortment of our flavours, boxed for gifting. A generous, giftable pack perfect for celebrations, thank-yous or sharing around the table.",
   },
   {
     slug: "cookie-gifting-mini-basque-and-3-cookies",

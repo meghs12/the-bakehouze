@@ -6,6 +6,8 @@
 export type ProductCategory =
   | "cookies"
   | "buns"
+  | "cinnamon-rolls"
+  | "mini-cupcakes"
   | "nutella cupcakes"
   | "cheesecake"
   | "brownies"
